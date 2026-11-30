@@ -3,7 +3,8 @@ function Header() {
         color: 'red',
         backgroundColor: 'lightblue',
         fontSize: '20px',
-        padding: '10px'
+        padding: '10px',
+        fontFamily: 'Arial, sans-serif'
     }
 
     return <>
