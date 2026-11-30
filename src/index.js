@@ -6,7 +6,7 @@ import reportWebVitals from './reportWebVitals';
 
 function Car () {
   return (
-    <h2>Hi, I</h2>
+    <h2>Hi, I'm a Car</h2>
   )
 }
 
@@ -14,7 +14,7 @@ function Car () {
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Car />
   </React.StrictMode>
 );
 
