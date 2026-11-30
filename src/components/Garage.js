@@ -13,6 +13,8 @@ function Garage () {
         {brand: "Toyota", color: "Blue"},
         {brand: "Honda", color: "Black"}
     ]
+
+    const numberList = []
     const showCarInfo = carInfo.brand && carInfo.color
     
     return (
