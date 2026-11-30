@@ -8,4 +8,4 @@ class Apple extends React.Component {
     }               
 }
 
-export default Apple;
+export default Apple
