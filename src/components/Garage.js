@@ -5,8 +5,8 @@ function Garage () {
     const isDoorOpened = false
     // const brand = 'Suzuki'
     // const color = 'Red'
-    // const carInfo = {brand: "Suzuki", color: "Red"}
-    const carInfo = {}
+    const carInfo = {brand: "Suzuki", color: "Red"}
+    // const carInfo = {}
     const appleInfo = {type: "Fuji", color: "Green"}
     const showCarInfo = carInfo.brand && carInfo.color
     
