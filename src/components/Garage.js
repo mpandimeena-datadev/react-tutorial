@@ -8,7 +8,8 @@ function Garage () {
     return (
     <>
       <h1>Who lives inside my Garage?</h1>
-      <Car brand={brand} color={color}/>
+      {/* <Car brand={brand} color={color}/> */}
+      <Car carInfo={carInfo}/>
       <Apple/>
     </>
   )
