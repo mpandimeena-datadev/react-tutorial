@@ -23,7 +23,7 @@ function Garage () {
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <Car />
+    <Garage />
   </React.StrictMode>
 );
 
