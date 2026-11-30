@@ -12,7 +12,10 @@ function Car () {
 
 function Garage () {
   return (
-    <h1>Hi, I'm a Car</h1>
+    <div>
+      <h1>Who lives inside my Garage?</h1>
+      <Car / >
+    </div>
   )
 }
 
