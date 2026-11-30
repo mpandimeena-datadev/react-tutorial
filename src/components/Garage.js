@@ -4,6 +4,7 @@ import Apple from './Apple';
 function Garage () {
     const brand = 'Suzuki'
     const color = 'Red'
+    const carInfo = {}
     return (
     <>
       <h1>Who lives inside my Garage?</h1>
