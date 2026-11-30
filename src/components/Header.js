@@ -11,7 +11,7 @@ function Header() {
 
     return <>
         {/* <h1 style={myStyle}>Hello Styling</h1> */}
-        <h1 style={myStyle}>Hello Styling</h1>
+        <h1 classN>Hello Styling</h1>
         <p>Add a little style</p>
     </>
 }
