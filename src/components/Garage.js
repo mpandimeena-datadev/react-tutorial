@@ -3,11 +3,11 @@ import Apple from './Apple';
 
 function Garage () {
     const brand = 'Suzuki'
-    c
+    const color = 'Red'
     return (
     <>
       <h1>Who lives inside my Garage?</h1>
-      <Car brand={brand}/>
+      <Car brand={brand} color={color}/>
       <Apple/>
     </>
   )
