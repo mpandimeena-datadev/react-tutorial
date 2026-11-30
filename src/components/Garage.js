@@ -24,11 +24,7 @@ function Garage () {
         <Apple appleInfo={appleInfo} />
         {isDoorOpened ? <h2>Garage door is opened</h2> : <h2>Garage door is closed</h2>}
         <ul>
-            {carList.map((car, index) => (
-                <li key={index}>
-                    <Car carInfo={car} />
-                </li>
-            ))}
+            {}
         </ul>
     </>
     )
