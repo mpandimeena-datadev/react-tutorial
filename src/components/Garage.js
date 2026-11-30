@@ -14,7 +14,7 @@ function Garage () {
       {/* <Car brand={brand} color={color}/> */}
       {carInfo.brand && carInfo.color ? <Car carInfo={carInfo} /> : null}
       <Apple appleInfo={appleInfo} />
-      {isDoorOpened ? 'opened' : 'closed'}<h2>The door i</h2>
+      {isDoorOpened ? <h2>The door is opened</h2> : <h2>The door is closed</h2>}
     </>
     )
 } 
