@@ -2,6 +2,7 @@ import Car from './Car';
 import Apple from './Apple';
 
 function Garage () {
+    const isDoorOpened = true
     // const brand = 'Suzuki'
     // const color = 'Red'
     const carInfo = {brand: "Suzuki", color: "Red"}
