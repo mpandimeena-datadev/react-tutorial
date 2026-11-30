@@ -4,7 +4,7 @@ function Header() {
         backgroundColor: 'lightblue',
         fontSize: '20px',
         padding: '10px',
-        fontFamily: 'Arial, sans-serif'
+        fontFamily: 'Sans-serif'
     }
 
     return <>
