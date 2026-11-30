@@ -1,5 +1,4 @@
 function Car () {
-  
     const brand = 'Ford';
     const text = 'I am a Car!';
     return (
