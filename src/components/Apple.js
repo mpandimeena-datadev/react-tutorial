@@ -6,7 +6,7 @@ class Apple extends React.Component {
         const {type, color} = appleInfo
         const text = `I am a ${color} ${type}`;
         return (
-            <h2>Hi, I'm an Apple</h2>
+            <h2>{text}</h2>
         );
     }               
 }
