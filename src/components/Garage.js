@@ -19,20 +19,20 @@ function Garage () {
     const showCarInfo = carInfo.brand && carInfo.color
     
     return (
-    <>
-        <h1>Who lives inside my Garage?</h1>
-        {/* <Car brand={brand} color={color}/> */}
-        {showCarInfo ? <Car carInfo={carInfo} /> : null}
-        {/* {showCarInfo && <Car carInfo={carInfo} /> } */}
-        <Apple appleInfo={appleInfo} />
-        {isDoorOpened ? <h2>Garage door is opened</h2> : <h2>Garage door is closed</h2>}
-        <ul>
-            {carList.map((carInfo) => <li key={carInfo.brand}><Car carInfo={carInfo} /></li>)}
-        </ul>
-        <ul>
-            {numberList.map((e,index) => <p key={index}>{e}</p>)}
-        </ul>
-    </>
+        <>
+            <h1>Who lives inside my Garage?</h1>
+            {/* <Car brand={brand} color={color}/> */}
+            {showCarInfo ? <Car carInfo={carInfo} /> : null}
+            {/* {showCarInfo && <Car carInfo={carInfo} /> } */}
+            <Apple appleInfo={appleInfo} />
+            {isDoorOpened ? <h2>Garage door is opened</h2> : <h2>Garage door is closed</h2>}
+            <ul>
+                {carList.map((carInfo) => <li key={carInfo.brand}><Car carInfo={carInfo} /></li>)}
+            </ul>
+            <ul>
+                {numberList.map((e,index) => <p key={index}>{e}</p>)}
+            </ul>
+        </>
     )
 } 
 
