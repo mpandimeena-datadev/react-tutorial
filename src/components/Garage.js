@@ -1,3 +1,5 @@
+import Car from './Car';
+
 function Garage () {
   return (
     <>
