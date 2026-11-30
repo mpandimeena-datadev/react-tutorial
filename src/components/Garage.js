@@ -13,7 +13,7 @@ function Garage () {
       <Car carInfo={carInfo} />
       <Apple appleInfo={appleInfo} />
     </>
-  )
+    )
 } 
 
 export default Garage
