@@ -5,7 +5,7 @@ function Garage () {
     // const brand = 'Suzuki'
     // const color = 'Red'
     const carInfo = {brand: "Suzuki", color: "Red"}
-    const appleInfo = {brand: "Apple", color: "Green"}
+    const appleInfo = {type: "Apple", color: "Green"}
     return (
     <>
       <h1>Who lives inside my Garage?</h1>
