@@ -30,7 +30,7 @@ function Garage () {
             {carList.map((carInfo) => <li key={carInfo.brand}><Car carInfo={carInfo} /></li>)}
         </ul>
         <ul>
-            {numberList.map(() => <p></p>)}
+            {numberList.map((e) => <p>{e}</p>)}
         </ul>
     </>
     )
