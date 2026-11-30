@@ -5,7 +5,7 @@ function Header() {
         padding: '10px',
         fontFamily: 'Sans-serif'
     }
-
+    
     return <>
         <h1 style={myStyle}>Hello Styling</h1>
         <p>Add a little style</p>
