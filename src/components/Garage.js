@@ -4,7 +4,7 @@ import Apple from './Apple';
 function Garage () {
     // const brand = 'Suzuki'
     // const color = 'Red'
-    const carInfo = {brand: "Suzuki", color: "Red"}
+    //const carInfo = {brand: "Suzuki", color: "Red"}
     const appleInfo = {type: "Fuji", color: "Green"}
     return (
     <>
