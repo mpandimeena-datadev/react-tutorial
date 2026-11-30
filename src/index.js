@@ -10,6 +10,12 @@ function Car () {
   )
 }
 
+function Garage () {
+  return (
+    <h1>Hi, I'm a Car</h1>
+  )
+}
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
