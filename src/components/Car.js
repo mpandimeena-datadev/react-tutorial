@@ -4,7 +4,7 @@ function Car (props) {
     // const {brand, color} = props
     const {carInfo} = props
     // const text = `I am a ${color} ${brand} Car`;
-    
+    const text = `I am a ${carInfo.color} ${carInfo.brand} Car`;
     return (
         <h2>{text}</h2>
   )
