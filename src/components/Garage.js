@@ -1,0 +1,22 @@
+import Car from './Car';
+import Apple from './Apple';
+
+function Garage () {
+    const isDoorOpened = true
+    // const brand = 'Suzuki'
+    // const color = 'Red'
+    const carInfo = {brand: "Suzuki", color: "Red"}
+    // const carInfo = {}
+    const appleInfo = {type: "Fuji", color: "Green"}
+    return (
+    <>
+      <h1>Who lives inside my Garage?</h1>
+      {/* <Car brand={brand} color={color}/> */}
+      {carInfo.brand && carInfo.color ? <Car carInfo={carInfo} /> : null}
+      <Apple appleInfo={appleInfo} />
+      <h2>The door is {isDoorOpened ? 'opened' : 'closed'}</h2>
+    </>
+    )
+} 
+
+export default Garage
