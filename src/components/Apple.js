@@ -1,5 +1,5 @@
+import React from 'react';
 
-
-class Apple {
+class Apple extends React.Component {
 
 }
