@@ -8,7 +8,8 @@ import Garage from './components/Garage';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <Garage />
+    {/* <Garage /> */}
+    <Header />
   </React.StrictMode>
 );
 
