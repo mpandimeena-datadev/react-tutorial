@@ -6,7 +6,7 @@ function Garage () {
     return (
     <>
       <h1>Who lives inside my Garage?</h1>
-      <Car/>
+      <Car brand/>
       <Apple/>
     </>
   )
