@@ -24,7 +24,7 @@ function Garage () {
         <Apple appleInfo={appleInfo} />
         {isDoorOpened ? <h2>Garage door is opened</h2> : <h2>Garage door is closed</h2>}
         <ul>
-            <li></li>
+            <li><Car/></li>
         </ul>
     </>
     )
