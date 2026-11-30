@@ -5,7 +5,9 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 
 function Car () {
-  
+  return (
+    <h2>Hi, I</h2>
+  )
 }
 
 
