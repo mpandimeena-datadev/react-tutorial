@@ -2,7 +2,6 @@ function Header() {
     const myStyle = {
         color: 'red',
         backgroundColor: 'lightblue',
-        fontSize: '20px',
         padding: '10px',
         fontFamily: 'Sans-serif'
     }
