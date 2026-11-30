@@ -8,7 +8,11 @@ function Garage () {
     const carInfo = {brand: "Suzuki", color: "Red"}
     // const carInfo = {}
     const appleInfo = {type: "Fuji", color: "Green"}
-    const carList = []
+    const carList = [
+        {brand: "Suzuki", color: "Red"},
+        {brand: "Toyota", color: "Blue"},
+        {brand: "Honda", color: "Black"}
+    ]
     const showCarInfo = carInfo.brand && carInfo.color
     
     return (
