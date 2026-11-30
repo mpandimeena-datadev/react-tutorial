@@ -3,7 +3,7 @@ function Car (props) {
     // const color = props.color
     // const {brand, color} = props
     const {carInfo} = props
-    const {brand, color} = props
+    const {brand, color} = proIpcar
     // const text = `I am a ${color} ${brand} Car`;
     const text = `I am a ${carInfo.color} ${carInfo.brand} Car`;
     return (
