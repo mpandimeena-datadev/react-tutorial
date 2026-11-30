@@ -4,12 +4,6 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
-function Car () {
-  return (
-    <h2>Hi, I'm a Car</h2>
-  )
-}
-
 function Garage () {
   return (
     <>
