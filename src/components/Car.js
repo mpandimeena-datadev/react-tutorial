@@ -4,4 +4,4 @@ function Car () {
   )
 }
 
-ex
+export default Car;
