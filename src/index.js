@@ -17,7 +17,7 @@ function Garage () {
       <Car/>
     </>
   )
-}
+} 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
