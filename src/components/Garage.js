@@ -2,7 +2,8 @@ import Car from './Car';
 import Apple from './Apple';
 
 function Garage () {
-    const brand = 'Suzuki';
+    const brand = 'Suzuki'
+    c
     return (
     <>
       <h1>Who lives inside my Garage?</h1>
