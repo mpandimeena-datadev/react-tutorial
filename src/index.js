@@ -5,15 +5,6 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import Car from './components/Car';
 
-function Garage () {
-  return (
-    <>
-      <h1>Who lives inside my Garage?</h1>
-      <Car/>
-    </>
-  )
-} 
-
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
