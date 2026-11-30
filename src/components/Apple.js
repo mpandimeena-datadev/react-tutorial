@@ -2,7 +2,8 @@ import React from 'react';
 
 class Apple extends React.Component {
     render() {
-        
+        return (
+            <h2>Hi, I'm an Apple</h2>
+        );
     }
-
 }
