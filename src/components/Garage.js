@@ -15,7 +15,7 @@ function Garage () {
     ]
 
     const numberList = [1,2,3,4,5,6]
-    
+
     const showCarInfo = carInfo.brand && carInfo.color
     
     return (
@@ -28,6 +28,9 @@ function Garage () {
         {isDoorOpened ? <h2>Garage door is opened</h2> : <h2>Garage door is closed</h2>}
         <ul>
             {carList.map((carInfo) => <li key={carInfo.brand}><Car carInfo={carInfo} /></li>)}
+        </ul>
+        <ul>
+            {number}
         </ul>
     </>
     )
