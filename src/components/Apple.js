@@ -5,5 +5,5 @@ class Apple extends React.Component {
         return (
             <h2>Hi, I'm an Apple</h2>
         );
-    }
+    }               
 }
